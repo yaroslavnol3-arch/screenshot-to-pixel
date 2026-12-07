@@ -1,0 +1,27 @@
+{
+  "source": "uploaded archive c2ae178",
+  "scope": "verbatim project import only",
+  "capabilities": [
+    {
+      "capability": "frontend, backend, tests, documentation and deployment configuration",
+      "source": "screenshot-to-site-main.zip",
+      "outcome": "preserve without rewriting",
+      "status": "verified",
+      "next_action": "none for import"
+    },
+    {
+      "capability": "external Render backend",
+      "source": "render.yaml",
+      "outcome": "preserve; no deployment or service changes",
+      "status": "preserved",
+      "next_action": "wait for user authorization"
+    }
+  ],
+  "verification": {
+    "archive_parity": "all 191 staged files match byte-for-byte; public .env restored separately",
+    "preview": "portfolio application and backtest form render",
+    "build": "build OK",
+    "focused_tests": "3 Version 8 schema tests passed",
+    "live_backend_deployment": "not checked or changed"
+  }
+}
